@@ -1,7 +1,7 @@
 {
   "name": "EDDIE Sync Reaction",
   "style": "sync-reaction",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "canvas": {
     "width": 2160,
     "height": 3840,
@@ -10,16 +10,17 @@
   "sync": {
     "offsetSeconds": null,
     "measureEachProject": true,
-    "preserveContinuousSource": true
+    "preserveContinuousSource": true,
+    "sourcePlaybackRate": 1
   },
   "captions": {
     "font": "Arial",
     "bold": true,
-    "uppercase": true,
+    "uppercase": false,
     "fill": "#FFFFFF",
-    "activeWord": "#F1D688",
-    "outline": "#080C12",
-    "outlineWidth": 6,
+    "activeWord": null,
+    "outline": "#000000",
+    "outlineWidth": 7,
     "shadow": 2,
     "maxWords": 3,
     "maxCharacters": 23,
@@ -32,7 +33,7 @@
     },
     "commentary": {
       "x": 1080,
-      "y": 1860,
+      "y": 2120,
       "size": 136
     }
   },
@@ -56,7 +57,6 @@
   "hook": {
     "enabled": true,
     "startSeconds": 0,
-    "durationSeconds": 3,
     "position": "top-safe-area-clear-of-faces-and-source-captions",
     "referenceCanvas": [
       2160,
@@ -78,7 +78,8 @@
     "horizontalPadding": 52,
     "lineInkGap": 40,
     "upwardAdjustmentPixels": 16,
-    "maxWidth": 2040
+    "maxWidth": 2040,
+    "duration": "full-export"
   },
   "qualityDefaults": ".agents/skills/eddie/references/quality-defaults.md",
   "composition": {
@@ -93,7 +94,7 @@
     "fallback": "approved or explicitly requested layout"
   },
   "sourceOverlay": {
-    "placement": "calibrate per shot",
+    "placement": "center of lower two-thirds",
     "fit": "contain",
     "cornerRadius": 48,
     "shadow": {
@@ -101,6 +102,20 @@
       "opacity": 0.25,
       "blurPixels": 24,
       "offsetYPixels": 12
-    }
+    },
+    "centerNormalized": [
+      0.5,
+      0.6666666666666666
+    ],
+    "portraitReferenceSize": [
+      990,
+      1760
+    ]
+  },
+  "commentary": {
+    "playbackRate": 1.2,
+    "startsAt": "source overlay exit",
+    "preserveAudioPitch": true,
+    "retimeCaptions": true
   }
 }

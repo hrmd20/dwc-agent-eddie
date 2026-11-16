@@ -1,6 +1,6 @@
 ---
 name: eddie
-description: Edit videos with EDDIE MASTER EDITOR using captions and a hook, optional Google topic images, automatically selected Rapid Fire Q&A/rankings, or Sync and Async reaction videos. All modes target −14 LUFS integrated loudness; on-screen iPhone messages are opt-in.
+description: Edit videos with EDDIE MASTER EDITOR using captions and a hook, optional Google topic images, automatically selected Rapid Fire Q&A/rankings, or Sync Reaction videos. All modes target −14 LUFS integrated loudness; on-screen iPhone messages are opt-in.
 ---
 
 # EDDIE MASTER EDITOR — DWC Agent Eddie
@@ -9,19 +9,18 @@ MASTER EDITOR follows the simplified Preview 3 treatment: clean talking-head cut
 
 For first-use setup or the START HERE prompt, read [the welcome flow](../../../ONBOARDING.md). Keep normal editing requests direct; do not force onboarding.
 
-## Five modes: select from the brief and script
+## Four modes: select from the brief and script
 
 Honor an explicit mode or existing approved edit. Otherwise inspect the script/transcript:
 1. **Captions + text hook**: default for ordinary talking-head speech without an image request. Stationary Eddie captions and a snug translucent charcoal hook; no topic images.
 2. **Captions + Google images + text hook**: use when the user wants supporting topic pictures with explanatory speech. Search actual spoken terms on Google Images, select a suitable landscape image, preferably 16:9, using [image selection and rounded cards](references/image-selection.md), retain source URLs in the private project and use supplied/explicitly selected images in preference to search. Preserve aspect ratio and watermarks. Place pictures below captions with a small gap; hold for the discussed concept. Do not silently substitute generated pictures.
 3. **Rapid Fire — text hook + captions + Google images**: auto-select for repeated short questions with yes/no answers or rankings. Read [Rapid Fire](references/rapid-fire.md) for question/answer timing, larger /10 scores, Google images and AI/recorded interviewer options.
 
-4. **EDDIE Sync Reaction**: rounded source overlay with original audio, then full-screen doctor commentary and audio. Read [reaction selection](references/reaction.md) and [Sync Reaction](references/reaction-sync.md).
-5. **EDDIE Async Reaction**: source excerpt, then separately recorded full-screen doctor commentary, with optional supporting images/study excerpts below EDDIE captions. Read [reaction selection](references/reaction.md) and [Async Reaction](references/reaction-async.md). Both reaction modes support the [doctor cutout and source-video overlay](references/reaction-cutout.md). Script-only input receives a plan until footage is provided.
+4. **EDDIE Sync Reaction**: use the [Sync Reaction guide](references/reaction-sync.md) to download or pair source media, center the moving reel in the lower two-thirds and switch to full-screen commentary at 1.2×. Keep the top hook visible for the full video.
 
-All five modes target **−14 LUFS integrated loudness**, verified on the encoded export within ±0.5 LUFS, with true peak at or below −1 dBTP. Use measured two-pass normalization after balancing and conservative noise cleanup. This replaces the historical fixed 150% boost; do not stack gain. Read [mandatory third polishing layer](references/third-polish.md) for the release checklist.
+All four modes target **−14 LUFS integrated loudness**, verified on the encoded export within ±0.5 LUFS, with true peak at or below −1 dBTP. Use measured two-pass normalization after balancing and conservative noise cleanup. Apply the [third polishing layer](references/third-polish.md) before release.
 
-The [shared text hook](references/text-hook.md) defaults to this treatment: head-relative, horizontally centered ONE translucent gray rounded box enclosing both lines at the hairline, nudged slightly upward, maximum two lines, large bold white text with selected yellow emphasis, visible from 0–3 seconds. Center the visible text with equal top/bottom padding. An explicit no-hook request overrides this default. For Async Reaction, use the four-second hook and shot-specific placement described in [the Async Reaction reference](references/reaction-async.md). Read the applicable reference before placing the hook.
+The [shared text hook](references/text-hook.md) uses one snug translucent charcoal rectangle, bold white text with one yellow keyword, and up to two lines. Center it on the hairline with a small upward clearance. Sync Reaction holds a stable top hook throughout. Other modes default to 0–3 seconds. Honor the user’s requested wording, placement and duration.
 
 Explicit on-screen SMS/iPhone messages enable the additional [iPhone message treatment](references/iphone-messages.md). Ordinary captions, hooks, or merely saying “text” do not activate notifications.
 
@@ -29,7 +28,7 @@ With a script alone, prepare the hook, question/answer map and visual plan; do n
 
 ## Default quality pass for every practice
 
-For every new edit in all five modes, apply [quality defaults](references/quality-defaults.md): complete speech cleanup and second-pass review, conservative voice isolation/denoise, measured −14 LUFS normalization, centered proportional framing without accidental edge bars, and 4K delivery. Honor user overrides and preserve approved audio/cuts during visual-only revisions. These are editing instructions, not model fine-tuning or a promise of error-free results.
+For every new edit in all four modes, apply [quality defaults](references/quality-defaults.md): complete speech cleanup and second-pass review, conservative voice isolation/denoise, measured −14 LUFS normalization, centered proportional framing without accidental edge bars, and 4K delivery. Honor user overrides and preserve approved audio/cuts during visual-only revisions. These are editing instructions, not model fine-tuning or a promise of error-free results.
 
 Before delivering any completed video, complete [the mandatory third polishing layer](references/third-polish.md). Internal QC renders are allowed, but unresolved or unperformed checks block delivery unless the user explicitly requests a provisional preview. Before final delivery, run [EDDIE Quality Check](../eddie-quality-check/SKILL.md). Its executable report records Passed / Needs review / Not checked against the exact export. Preserve REVIEW status whenever any required check is unresolved or unperformed.
 
@@ -41,9 +40,9 @@ Use the user's footage, output folder, any supplied pictures and optional click 
 
 Clean recording setup, false starts, coughs and excessive gaps while preserving meaning, natural delivery, complete first/last words and closing phrases. Check every join in context so quiet syllables are not cut off. Keep an approved cut intact when revising only captions or visuals. Retain source ranges and retime captions after editing.
 
-## Shared subject framing — all five modes
+## Shared subject framing — all four modes
 
-Before overlays, read [subject framing](references/framing.md). Automatically correct unintentionally off-center direct-to-camera talking-head shots using a stable, proportional crop. Preserve intended side angles, nurse/interview compositions and reaction layouts. Frame first, then calibrate stationary captions and visuals. Use the shared top-hook layout in all five modes.
+Before overlays, read [subject framing](references/framing.md). Automatically correct unintentionally off-center direct-to-camera talking-head shots using a stable, proportional crop. Preserve intended side angles, nurse/interview compositions and reaction layouts. Frame first, then calibrate stationary captions and visuals. Use the shared top-hook layout in all four modes.
 
 ### Clean voice and centered talking-head cuts
 

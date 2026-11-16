@@ -1,38 +1,22 @@
 # EDDIE Sync Reaction
 
-Use the user's original clip, separate reaction recording and output folder. Ask for missing files; do not borrow another user's media. Identify which recording is the source and which is the presenter before editing. Discover local FFmpeg, FFprobe, a word-timestamp transcriber and caption renderer. No paid service is required.
+Use the doctor’s reaction recording as the full-frame base. Play the source reel in a rounded lower overlay at its original speed with its original audio. When it ends, remove the overlay and start the doctor’s full-screen commentary at 1.2×. The top hook stays visible through both sections.
 
-## Playback and commentary
+## Retrieve and match the source
 
-Use the doctor’s recording as the full-frame base. Start the source excerpt as a moving overlay while the doctor watches. Align visible reactions using a playback cue or matching audio when available. Check for drift at the beginning and end. Keep the source at its original speed and retain enough context to complete the thought.
+1. Use the supplied source file first. For a batch, make a private list of reel URLs, downloaded files and matching reaction takes. Check the requested raw-media folder for an existing copy before downloading. A reel ID in the filename helps distinguish similar clips and alternate takes.
+2. If only a link is available, use the platform’s download option where available. For public Instagram Reels, the practice’s browser fallback is [SnapInsta Reels Downloader](https://snapinsta.to/en45/instagram-reels-downloader). Submit the public reel URL, choose the best available MP4 and save it in the requested raw-media folder or the private project. If using an already installed [yt-dlp](https://github.com/yt-dlp/yt-dlp), check whether it supports the specific URL. Availability varies by platform and post. If the reel is unavailable or a verified copy cannot be obtained, ask for the source file.
+3. Open the downloaded file and compare it with the linked reel. Confirm the creator or clip content and expected duration, and verify that it plays and contains the original audio. Pair it to the right take using a playback cue or distinctive matching audio from multiple points. Check for drift across the selected excerpt. Record incomplete or unmatched items individually in a batch.
 
-While the overlay plays, use the source clip's original audio alone. Mute the doctor's microphone during this interval, including any recorded source bleed. At the source's end, remove the overlay and bring in the doctor's audio on the first complete word of their response. Trim setup and pauses at the handoff without clipping either speaker. Record the edit points and retime captions after cuts.
+## Compose the source and commentary
 
-## Layout
+- Use a 2160 × 3840 canvas at 30 fps unless requested otherwise. Center the source in the middle of the lower two-thirds of the frame, near x=50% and y=67% for its center. A portrait reel can start around 990 × 1760 on a 4K canvas. Preserve its aspect ratio and embedded captions. Adjust size or position to keep important action and the doctor’s face clear.
+- Use rounded corners and a subtle soft shadow. A useful 4K starting point is a 48 px corner radius with a 25% shadow, 12 px downward offset and 24 px blur. Use a [doctor foreground cutout](reaction-cutout.md) when the composition calls for it.
+- Place the [Master Editor hook](text-hook.md) in the top safe area near the doctor’s hairline. Hold one stable, snug charcoal panel with bold white text and one yellow keyword from the first frame through the last. Keep it on its own canvas layer through crop changes and the switch to full-screen commentary.
+- During source playback, mute the doctor track to avoid room bleed. Retain enough of the original reel for the sentence or thought to finish. At the switch, start on the doctor’s first complete substantive word and remove setup or dead air. Treat the source and commentary as separate ranges.
+- After making speech cuts, retime the doctor’s dialogue and footage together at **1.2×** with pitch-preserving audio tempo. Retime every caption cue and picture event to the same commentary timeline. Keep source picture and audio at **1×**. Honor explicit timing overrides.
+- Preserve embedded source captions and add source captions only when needed. Use bold white, outlined EDDIE captions for the doctor, usually in 1–3 word phrases. Calibrate their fixed position near the base of the neck, below the mouth. Check timing and word endings after the speed change. Add a click only when requested.
 
-Use a 2160 × 3840 canvas at 30 fps. Preserve the source aspect ratio. Mask the moving source overlay to rounded corners and put a subtle, soft drop shadow behind it. At 4K, start with a 48 px corner radius and a soft black shadow at about 25% opacity, with a 12 px downward offset and 24 px blur. Scale the treatment for the card size. Keep the shadow outside the clip and avoid a hard outline.
+## Verify the export
 
-Choose the overlay position for the actual shot. Keep it clear of the doctor's face, important gestures, source captions and the top hook. Use the tracked doctor cutout as a foreground layer when needed for the composition. Keep the doctor’s recording as the full-frame base. Preserve an explicitly requested or approved layout.
-
-Place the [approved Master Editor hook](text-hook.md) in the top safe area. Use a single snug translucent charcoal rounded box, bold white text and one yellow keyword. Default to the first three seconds. Keep the overlay and text stable in canvas coordinates through camera reframes. Use the uploaded reference for the overlay treatment and the source-to-commentary sequence.
-
-## Captions
-
-Match this reaction-specific treatment: Arial Bold or a similar licensed sans-serif, uppercase white with warm gold #F1D688 highlighting the currently spoken word, dark outline and subtle shadow. Short chunks: usually 1–3 words, about 23 characters maximum. Captions remain stationary within each layout; word color changes, position does not.
-
-At 1080 × 1920, using ASS/libass coordinates and center alignment:
-- Source speech: about 62 px at (540,1260), in a clear region. Preserve embedded source captions and add source captions only when needed.
-- Full-screen presenter commentary: about 68 px at (540,930), calibrated below the neckline for the actual footage.
-- Outline about 3 px, shadow 1 px. Split overlong chunks before reducing type size.
-
-Use separate caption tracks for the source and the doctor, switching at the audio handoff. Show actual spoken words, correct obvious transcription errors and topic spellings against the audio, and do not invent speech. Preserve profanity unless the user requests censoring.
-
-## Audio
-
-Use the original source audio during the overlay and the doctor's recorded audio after it. Balance the two segments and apply the Master Editor's measured −14 LUFS target and −1 dBTP ceiling. Review the handoff for an intact first word, echo and abrupt level changes. Add a click only when explicitly requested.
-
-## Deliver and verify
-
-Render a new H.264 MP4 (yuv420p, CRF 18 or comparable quality), AAC 48 kHz, fast-start metadata. Keep originals and earlier exports intact. Inspect the encoded beginning, synchronized reaction moments, rounded mask and shadow, caption bounds, every edited commentary join, final word and consecutive frames around the full-screen transition. Check full decode, duration, frame count, A/V sync and loudness. Automated correlation/transcription supplements listening; label any unperformed listening review honestly.
-
-Save the completed version in the requested folder. Keep recordings, transcripts, synchronization notes, exports and click audio in ignored projects/. The public package contains reusable instructions and presets only. Current user directions override defaults.
+Balance the two segments to the [Master Editor loudness target](quality-defaults.md). Verify the hook at the start, handoff, zooms and final frame. Check the overlay position and source audio, the doctor’s first and last words, and that caption timings match the accelerated commentary. Apply [the third polishing pass](third-polish.md) to the encoded 4K export. Record source links, playback alignment, edit ranges and review evidence in the private project.

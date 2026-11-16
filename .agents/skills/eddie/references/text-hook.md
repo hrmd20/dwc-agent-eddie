@@ -1,6 +1,6 @@
 # Shared EDDIE MASTER EDITOR text hook
 
-Approved 2026-11-06: Dr. Vass-style single panel, refined with the APX batch. Applies to Master Editor captions + hook, captions + images + hook, Rapid Fire, Sync Reaction and Async Reaction. Explicit user instructions and an existing approved edit take precedence.
+Approved 2026-11-06: Dr. Vass-style single panel, refined with the APX batch. Applies to Master Editor captions + hook, captions + images + hook, Rapid Fire and Sync Reaction. Explicit user instructions and an existing approved edit take precedence.
 
 ## Appearance
 
@@ -18,7 +18,7 @@ Keep the panel off eyebrows, eyes and face, and leave speech captions unobstruct
 
 ## Timing and review
 
-Default timing remains 0–3 seconds, with a clean exit at 3.000 seconds. Do not silently make a hook persistent. INSIDER TEXT retains its separately requested persistent duration. No-hook requests override the default.
+Sync Reaction holds the hook from the first frame through the last frame, including the source-to-commentary handoff. INSIDER TEXT has its own persistent hook. Other modes default to 0–3 seconds. Explicit timing and no-hook requests take precedence.
 
 For batch changes, show labeled screenshot previews from actual footage first and await approval before rendering when requested. Use a face-visible frame; disclose when it is outside the normal hook interval rather than implying timing approval. After approval inspect the entire hook interval and exit in the encoded video. Preserve originals, cut, speech captions, images and audio for hook-only changes; never apply another 150% gain.
 

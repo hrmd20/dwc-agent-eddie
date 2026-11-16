@@ -1,6 +1,6 @@
 # Subject framing across Master Editor modes
 
-Apply this pass before placing captions, hooks, images or iPhone messages in all five modes. Inspect actual footage; a script cannot establish camera angle or framing. Preserve explicit user framing and an approved crop during unrelated revisions.
+Apply this pass before placing captions, hooks, images or iPhone messages in all four modes. Inspect actual footage; a script cannot establish camera angle or framing. Preserve explicit user framing and an approved crop during unrelated revisions.
 
 ## Identify the shot
 - Direct-to-camera, single presenter: center the head and upper torso horizontally when the original is unintentionally off-center. Preserve recorded eye contact; this is reframing, not synthetic gaze correction.
@@ -17,7 +17,7 @@ Apply this pass before placing captions, hooks, images or iPhone messages in all
 ## Overlay zones and the supplied example
 Use the supplied example as a centered, upper-body, direct-eye-contact composition, not as a universal font/color treatment or a requirement to copy its product branding.
 
-All five modes use the [shared top-centered hook](text-hook.md) for 0–3 seconds, with two lines maximum and equal padding. Preserve approved wording. The November 6 shared hook uses a translucent charcoal panel, white lettering and yellow keyword emphasis.
+Use the [shared top-centered hook](text-hook.md) with two lines maximum and equal padding. Sync Reaction keeps the hook visible throughout. Other Master Editor modes default to 0–3 seconds.
 
 Approximate portrait zones for the top-hook layout (pixel examples use a 1080×1920 reference; double for 4K):
 - Hook: derive its position from actual head/hair bounds after cropping, using the shared hook reference. Use the shared single-panel hairline placement with its small upward clearance; never default to the top edge or a fixed high inset. Use natural line breaks.

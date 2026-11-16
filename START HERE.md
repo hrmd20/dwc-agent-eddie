@@ -29,10 +29,9 @@ A script alone is enough to plan an edit. EDDIE needs your footage to make your 
 | A clean doctor-to-camera video with captions and an opening title | Captions + hook |
 | Pictures illustrating what the doctor discusses | Captions + images + hook |
 | Quick questions, yes/no answers or ratings out of 10 | Rapid Fire |
-| The doctor reacting in a corner while another clip plays | Sync Reaction |
-| Another clip first, followed by the doctor's full-screen response | Async Reaction |
+| A reel centered in the lower two-thirds, then full-screen commentary at 1.2× | Sync Reaction |
 
-These five styles are inside **EDDIE MASTER EDITOR**. It uses 150% audio gain once with peak protection; you can request a different volume. All five styles include a 3-second top-centered title: maximum two lines, white rounded box, black text/red emphasis and equal padding. You can request no title.
+These four styles are part of **EDDIE MASTER EDITOR**. The charcoal title with white text and a yellow keyword stays on throughout Sync Reaction. The other modes default to a three-second title. Audio targets −14 LUFS. Direct-to-camera edits use subtle cut-ins and returns to the wider shot. Picture-enabled edits use clear landscape images below the captions.
 
 Also available: **EDDIE Claude** for tightly cut vertical videos with centered framing and AI noise removal, **Landscape** for horizontal videos and **Carousel** for Canva slides using your own editable template.
 
@@ -50,7 +49,7 @@ Also available: **EDDIE Claude** for tightly cut vertical videos with centered f
 1. EDDIE checks the recording and available editing tools.
 2. It recommends a style and explains the plan briefly.
 3. For your first edit, ask for a 10-second preview or storyboard. Review framing, captions and images before spending time on the full export.
-4. Say **“Make the full video”** when you like the preview. Give specific feedback such as “Move the captions higher” or “Use Async Reaction.”
+4. Say **“Make the full video”** when you like the preview. Give specific feedback such as “Move the captions higher” or “Move the source reel lower.”
 5. EDDIE saves a new video in your chosen folder and gives you a link. Your original recording stays intact. Posting to social media is a separate request and needs your connected account.
 
 If you already know what you want, you can request a full edit immediately.

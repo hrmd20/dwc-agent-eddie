@@ -5,4 +5,4 @@ description: Edit EDDIE Sync Reaction videos with a rounded source-video overlay
 
 # EDDIE Sync Reaction
 
-Use the [Sync Reaction recipe](../eddie/references/reaction-sync.md) in EDDIE MASTER EDITOR. The existing skill ID remains available for Sync Reaction projects. For source-first footage with separately recorded commentary, see [Async Reaction](../eddie/references/reaction-async.md).
+Use the [Sync Reaction recipe](../eddie/references/reaction-sync.md) in EDDIE MASTER EDITOR. The existing skill ID remains available for Sync Reaction projects.

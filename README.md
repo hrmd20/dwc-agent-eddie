@@ -1,6 +1,6 @@
 # DWC AGENT EDDIE
 
-**Digital White Coat content workflows: EDDIE MANAGER, EDDIE MASTER EDITOR, Carousel, Landscape, Sync Reaction, Rapid Fire and EDDIE Claude. Async Reaction is included inside Master Editor. EDDIE INSIDER TEXT is its named message-commentary variant.**
+**Digital White Coat content workflows: EDDIE MANAGER, EDDIE MASTER EDITOR, Carousel, Landscape, Sync Reaction, Rapid Fire and EDDIE Claude. EDDIE INSIDER TEXT is its named message-commentary variant.**
 
 ## New here? Start here
 
@@ -16,7 +16,7 @@ EDDIE guides your first edit, recommends a style and checks the tools. The downl
 
 | Style | Style version | Visual treatment | You provide |
 | --- | --- | --- | --- |
-| **EDDIE MASTER EDITOR** | 1.1.0 | **1. Captions + hook:** Eddie captions and a 3-second text hook.<br><br>**2. Captions + Google images + hook:** Adds relevant images below the captions.<br><br>**3. Rapid Fire:** Question-and-answer timing, Google images, large ratings or answer labels, and a 3-second hook.<br><br>**4. Sync Reaction:** Rounded source overlay with original audio, then full-screen commentary.<br><br>**5. Async Reaction:** Source clip, then separate full-screen doctor commentary with supporting images/study excerpts below EDDIE captions. | Your recording; for Reaction, the original clip and your reaction recording |
+| **EDDIE MASTER EDITOR** | 1.3.0 | **Captions + hook:** Clean talking-head cuts and subtle punch-ins.<br><br>**Captions + Google images + hook:** Sharp, relevant 16:9 images below the captions, with rounded corners and a soft shadow.<br><br>**Rapid Fire:** Q&A, scores and topic images.<br><br>**Sync Reaction:** Full-length top hook, rounded reel centered in the lower two-thirds, then full-screen commentary at 1.2×. | Your recording. For reactions, also provide the source clip or public reel URL. |
 | **EDDIE INSIDER TEXT** | 1.0.0 | Full-video charcoal/yellow hook close above the head, captions below the lips, supplied message screenshots; optional requested blur/beep censorship | Recording, message screenshots and hook wording |
 | **EDDIE MANAGER — BASIC** | 1.1.0 | Vista Social uploads, channels, captions, scheduling, public replies, Opening DM and resource DM | Approved videos, matching scripts and connected Vista Social profiles |
 | **EDDIE Carousel** | 1.0.0 | Original educational carousels filled into your own Canva template | Editable Canva template, topic and optional inspiration |
@@ -36,7 +36,7 @@ The latest repository adds **EDDIE Landscape 1.0.0** and **EDDIE Sync Reaction 1
    cd dwc-agent-eddie
    ```
 2. Open the folder in your editing agent.
-3. Choose your workflow. For videos, provide footage and an output folder; Sync Reaction can use your supplied click sound; Async Reaction does not require one. MASTER EDITOR supports captions-only, or your own pictures with an optional click, and Reaction needs both the original clip and your reaction recording. For Carousel, share your own editable Canva template, topic and inspiration.
+3. Choose your workflow and provide the recording and output folder. For Sync Reaction, include the source clip or public reel URL. For Carousel, share your editable Canva template, topic and inspiration.
 4. Use one of these prompts:
 
 **EDDIE MASTER EDITOR**
@@ -168,44 +168,26 @@ Request iPhone messages or notifications on screen to enable the optional glass-
 
 EDDIE MASTER EDITOR detects repeated short questions, yes/no answers and rankings from your script or recording. It uses Eddie captions, a rounded translucent charcoal hook with white text and selected yellow emphasis just above the doctor’s head for the first **3 seconds**, larger /10 scores and Google topic images directly below captions. Supplied images and explicit style choices take priority. With a script alone it prepares the plan; footage or requested voice generation is needed to produce the video. AI interviewer and recorded nurse options are supported.
 
-## Master Editor: five modes
+## Master Editor: four modes
 
-1. **Captions + text hook** — no topic pictures.
-2. **Captions + Google images + text hook** — supporting pictures below captions.
-3. **Rapid Fire** — automatically selected for short Q&A/ranking scripts; hook, captions, Google images and large /10 scores.
+1. **Captions + text hook** — clean direct-to-camera cuts, stationary captions and a short opening hook.
+2. **Captions + Google images + text hook** — compare original-resolution Google Images results for the spoken topic. Put the strongest landscape image, ideally 16:9, below the captions with rounded corners and a soft shadow.
+3. **Rapid Fire** — automatically selected for short Q&A or rankings, with topic pictures and large /10 scores.
+4. **Sync Reaction** — the source reel plays at normal speed with its own audio, centered in the lower two-thirds of the doctor’s frame. The doctor’s full-screen commentary starts after the reel and plays at **1.2×**, with pitch preserved and captions retimed. The charcoal-and-yellow top hook stays on screen from the first frame through the last.
 
-4. **Sync Reaction** — rounded source overlay with original audio, followed by full-screen commentary.
-5. **Async Reaction** — source excerpt, then separately recorded full-screen doctor commentary with optional supporting visuals below EDDIE captions.
+Talking-head edits use a centered wide shot, a subtle punch-in at a meaningful line or cut, and a return to the wide shot after the thought. The captions, hook and picture cards stay fixed through each crop change. Outside Sync Reaction, the Master Editor hook defaults to three seconds. Explicit edit requests take precedence.
 
-The shared default is a **3-second hook positioned at the doctor’s hairline with a small upward clearance**, maximum two lines, ONE translucent gray rounded rectangle enclosing both lines, fitted to the complete text block, large bold white text/yellow keyword emphasis and minimal equal padding. All five target **−14 LUFS integrated** with peak protection. Async Reaction uses a four-second hook placed around the source captions and heavy white reaction captions in short beats. Explicit user choices override defaults. iPhone message overlays remain optional.
+### Start a reaction
 
-### Shared subject framing
-
-All five Master Editor modes inspect the footage before overlays. Direct-to-camera talking heads are centered when needed with a stable proportional crop, intact headroom and room for captions and images. Intentional side angles, interviews and reaction layouts remain intact. The shared head-relative hook is the default in all five modes. Reframing preserves recorded gaze and does not synthesize eye contact.
-
-### Sync and Async Reaction inside Master Editor
-
-Sync Reaction uses a rounded moving source overlay with a subtle drop shadow. Placement follows the shot. The original clip plays with its own audio, then the doctor’s audio starts after the clip. Use the approved charcoal-and-yellow hook at the top. A [doctor cutout](.agents/skills/eddie/references/reaction-cutout.md) is available when needed.
-
-Master Editor includes both reaction styles:
-
-- **EDDIE Sync Reaction:** rounded source overlay with original audio, then full-screen commentary. The existing standalone `eddie-reaction` skill and `--style reaction` command remain compatible; the displayed name is now EDDIE Sync Reaction.
-- **EDDIE Async Reaction:** source excerpt first, then separately recorded full-screen doctor commentary. Start the doctor’s response on the first substantive line or the requested phrase. Use the Hormozi med-spa treatment for framing, a four-second source hook and short white caption beats. Optional supporting visuals sit below the reaction captions.
-
-Say which format you want, or provide footage and a brief so Master Editor can choose. Existing approved edits retain their style. Both apply 150% audio gain once with peak protection. Script-only input produces a plan until footage is supplied.
+Supply your reaction recording and the original file or public source URL. EDDIE can reuse an existing download, use the platform’s download option where available, or follow the [source download steps](.agents/skills/eddie/references/reaction-sync.md#retrieve-and-match-the-source). For public Instagram Reels, the guide includes SnapInsta as a browser fallback. Each downloaded file is checked for its identity, picture and audio.
 
 ```bash
-python3 scripts/new_project.py my-sync-reaction --style sync-reaction
-python3 scripts/new_project.py my-async-reaction --style async-reaction
+python3 scripts/new_project.py my-reaction --style sync-reaction
 ```
 
-Instructions: [Sync](.agents/skills/eddie/references/reaction-sync.md) · [Async](.agents/skills/eddie/references/reaction-async.md).
+### Master Editor quality defaults
 
-### Master Editor quality defaults for every practice
-
-All five Master Editor modes now default to **4K delivery**, **150% audio applied once**, conservative **voice isolation and denoise**, a second speech-cleanup pass, and checks for accidental black edge bars. Keep the presenter centered, preserve complete words and natural pauses, and retime captions/images after edits. User overrides and approved edits take precedence. Preview links come before posting-folder moves or uploads.
-
-Read the [quality defaults](.agents/skills/eddie/references/quality-defaults.md). These instructions require actual export review; automated transcripts and successful renders cannot guarantee that every mistake was removed. An export without a full listening check must be labeled provisional.
+Default portrait delivery is **4K**. EDDIE checks complete words and endings, normalizes to **−14 LUFS**, and reviews image quality, overlay positions and caption timing on the encoded export. See the [quality checklist](.agents/skills/eddie/references/quality-defaults.md).
 
 ## EDDIE MANAGER — BASIC
 
