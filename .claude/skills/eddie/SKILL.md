@@ -15,7 +15,7 @@ Landscape and EDDIE INSIDER TEXT are optional extras and require an explicit use
 
 Honor an explicit mode or existing approved edit. Otherwise inspect the script/transcript:
 1. **Captions + text hook**: use for an explicit captions-only brief. Stationary Eddie captions and a snug translucent charcoal hook; no topic images.
-2. **Captions + Google images + text hook**: default for new talking-head edits unless the user requests captions only or an existing approved style applies. Add relevant supporting images at useful spoken concepts, not arbitrary decoration. Search actual spoken terms on Google Images, select a high-quality portrait image for a 9:16 card, using [image selection and rounded cards](references/image-selection.md), retain source URLs in the private project and use supplied/explicitly selected images in preference to search. Preserve aspect ratio and watermarks. Place pictures below captions with a small gap; hold for the discussed concept. Do not silently substitute generated pictures.
+2. **Captions + Google images + text hook**: default for new talking-head edits unless the user requests captions only or an existing approved style applies. Add relevant supporting images at useful spoken concepts, not arbitrary decoration. Search actual spoken terms on Google Images, select a high-quality landscape image for a 16:9 card, using [image selection and rounded cards](references/image-selection.md), retain source URLs in the private project and use supplied/explicitly selected images in preference to search. Preserve aspect ratio and watermarks. Place pictures below captions with a small gap; hold for the discussed concept. Do not silently substitute generated pictures.
 3. **Rapid Fire — text hook + captions + Google images**: auto-select for repeated short questions with yes/no answers or rankings. Read [Rapid Fire](references/rapid-fire.md) for question/answer timing, larger /10 scores, Google images and AI/recorded interviewer options.
 
 4. **EDDIE Sync Reaction**: use the [Sync Reaction guide](references/reaction-sync.md) to download or pair source media, center the moving reel in the lower two-thirds and switch to full-screen commentary at 1.2×. Keep the top hook visible for the full video.
@@ -66,7 +66,7 @@ For mode 1, omit all picture and click events. For a requested short preview, de
 
 For user-requested screenshot matching, persistent hooks, full-screen stills, transparent product cutouts, or slide/whoosh cues, read [requested visual revisions](references/requested-overrides.md). These opt-in treatments override defaults only for the requested edit.
 
-For sourced and supplied topic images, apply [image selection and rounded cards](references/image-selection.md): use high-quality Google-sourced 9:16 portrait picture cards, with rounded corners and a subtle shadow. Do not replace a topic image with a numbered text card or topic-name label. Preserve supplied aspect ratios, transparent cutouts and explicit user overrides.
+For sourced and supplied topic images, apply [image selection and rounded cards](references/image-selection.md): for talking-head, Rapid Fire and reaction supporting stills, use high-quality Google-sourced 16:9 landscape picture cards, with rounded corners and a subtle shadow. Do not replace a topic image with a numbered text card or topic-name label. Preserve supplied aspect ratios, transparent cutouts and explicit user overrides.
 
 ## Optional iPhone messages
 

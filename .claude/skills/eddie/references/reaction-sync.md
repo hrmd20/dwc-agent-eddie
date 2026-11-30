@@ -17,6 +17,10 @@ Use the doctor’s reaction recording as the full-frame base. Play the source re
 - After making speech cuts, retime the doctor’s dialogue and footage together at **1.2×** with pitch-preserving audio tempo. Retime every caption cue and picture event to the same commentary timeline. Keep source picture and audio at **1×**. Honor explicit timing overrides.
 - Preserve embedded source captions and add source captions only when needed. Use bold white, outlined EDDIE captions for the doctor, usually in 1–3 word phrases. Calibrate their fixed position near the base of the neck, below the mouth. Check timing and word endings after the speed change. Add a click only when requested.
 
+## Supporting images during commentary
+
+When supporting stills are requested or included in the approved commentary plan, use [the shared image-selection guide](image-selection.md): an exact visual match to the spoken point, high-quality original Google images or the user's selected assets, 16:9 landscape picture cards, rounded corners and a soft shadow. Match the visual type to the concept instead of substituting a generic person portrait. Keep cards below captions and clear of the face, source overlay and top hook; retime their cues with the commentary speed. Do not replace the source reaction clip with a still or force that clip into 16:9. This does not authorize adding unrelated images to a source-playback segment.
+
 ## Verify the export
 
 Balance the two segments to the [Master Editor loudness target](quality-defaults.md). Verify the hook at the start, handoff, zooms and final frame. Check the overlay position and source audio, the doctor’s first and last words, and that caption timings match the accelerated commentary. Apply [the third polishing pass](third-polish.md) to the encoded 4K export. Record source links, playback alignment, edit ranges and review evidence in the private project.

@@ -23,8 +23,8 @@
     "position": "directly-below-captions",
     "referenceTopY": 2400,
     "gapPixels": 40,
-    "maxWidth": 700,
-    "maxHeight": 1244,
+    "maxWidth": 1728,
+    "maxHeight": 972,
     "preserveAspectRatio": true,
     "optional": true,
     "entry": "instant",
@@ -32,17 +32,17 @@
     "hold": "static",
     "source": "User-supplied or selected first; otherwise original-resolution Google Images",
     "preferredPhotoAspectRatio": [
-      9,
-      16
+      16,
+      9
     ],
     "quality": "Inspect original-resolution candidates for topic accuracy, sharpness and readability; reject search thumbnails",
     "enabledByDefault": true,
     "textCardSubstitution": false,
-    "cornerRadius": 28,
+    "cornerRadius": 52,
     "shadow": {
       "opacity": 0.4,
-      "blur": 12,
-      "offsetY": 8
+      "blur": 20,
+      "offsetY": 16
     },
     "reference": ".agents/skills/eddie/references/image-selection.md"
   },
@@ -75,7 +75,7 @@
   },
   "calibration": "Calibrate once just below the beard/base of neck; keep captions stationary and pictures directly below the reserved caption bounds. Reference coordinates are starting points.",
   "styleId": "eddie-classic",
-  "releaseVersion": "1.3.1",
+  "releaseVersion": "1.3.2",
   "iphoneMessages": {
     "enabled": false,
     "activation": "Explicit request for text messages or iPhone notifications on screen",

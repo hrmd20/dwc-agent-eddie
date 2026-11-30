@@ -21,7 +21,7 @@ Apply these defaults to new videos for every practice. A supplied reference, exp
 - Use the [shared hook treatment](text-hook.md). Sync Reaction holds its hook through the final frame. Other Master Editor modes default to 0–3 seconds. Check clearance through crop changes and the reaction handoff.
 - Verify medical caption spelling against the audio and supplied script. Images appear only for the matching topic and leave when it ends, below captions and clear of the face. Prefer supplied assets and relevant actual ingredient images over unrelated product packaging. Pop/left-slide/whoosh treatments are available when requested; do not add automatic effects to every practice's video.
 
-- For picture-enabled modes, follow [image selection and rounded cards](image-selection.md): Google topic search, original-resolution images in 9:16 portrait cards, rounded corners and subtle shadows. Verify provenance, topic-aligned timing and actual 9:16 card geometry; numbered topic labels are not image replacements. Preserve supplied aspect ratios and transparent cutouts.
+- For picture-enabled modes, follow [image selection and rounded cards](image-selection.md): Google topic search, original-resolution images in 16:9 landscape cards, rounded corners and subtle shadows. Verify provenance, topic-aligned timing and actual 16:9 card geometry; numbered topic labels are not image replacements. Preserve supplied aspect ratios and transparent cutouts.
 
 ## Export and release
 - Default portrait output is 2160×3840 (4K); preserve requested landscape as 3840×2160. Scale overlay geometry with the canvas. Disclose when footage is upscaled; 4K export does not restore source detail.

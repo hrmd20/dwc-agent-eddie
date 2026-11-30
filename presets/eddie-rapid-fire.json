@@ -1,6 +1,6 @@
 {
   "name": "EDDIE Rapid Fire (Text hook, captions, images)",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "canvas": {
     "width": 2160,
     "height": 3840,
@@ -45,21 +45,21 @@
   },
   "images": {
     "top": 2260,
-    "max_width": 700,
-    "max_height": 1244,
+    "max_width": 1728,
+    "max_height": 972,
     "fit": "contain",
     "transition": "hard pop",
     "timing": "question through answer",
     "source": "Google Images unless supplied or explicitly selected alternatives",
     "preferredPhotoAspectRatio": [
-      9,
-      16
+      16,
+      9
     ],
-    "corner_radius": 28,
+    "corner_radius": 52,
     "shadow": {
       "opacity": 0.4,
-      "blur": 12,
-      "offset_y": 8
+      "blur": 20,
+      "offset_y": 16
     },
     "text_card_substitution": false,
     "quality": "Original-resolution Google source; not a search thumbnail",
