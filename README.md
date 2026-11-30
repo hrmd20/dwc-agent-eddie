@@ -16,7 +16,7 @@ EDDIE guides your first edit, recommends a style and checks the tools. The downl
 
 | Style | Style version | Visual treatment | You provide |
 | --- | --- | --- | --- |
-| **EDDIE MASTER EDITOR** | 1.3.0 | **Captions + hook:** Clean talking-head cuts and subtle punch-ins.<br><br>**Captions + Google images + hook:** Sharp, relevant 16:9 images below the captions, with rounded corners and a soft shadow.<br><br>**Rapid Fire:** Q&A, scores and topic images.<br><br>**Sync Reaction:** Full-length top hook, rounded reel centered in the lower two-thirds, then full-screen commentary at 1.2×. | Your recording. For reactions, also provide the source clip or public reel URL. |
+| **EDDIE MASTER EDITOR** | 1.3.1 | **Captions + hook:** Clean talking-head cuts and subtle punch-ins.<br><br>**Captions + Google images + hook:** Sharp, relevant 9:16 portrait images below the captions, with rounded corners and a soft shadow.<br><br>**Rapid Fire:** Q&A, scores and topic images.<br><br>**Sync Reaction:** Full-length top hook, rounded reel centered in the lower two-thirds, then full-screen commentary at 1.2×. | Your recording. For reactions, also provide the source clip or public reel URL. |
 | **EDDIE INSIDER TEXT** | 1.0.0 | Full-video charcoal/yellow hook close above the head, captions below the lips, supplied message screenshots; optional requested blur/beep censorship | Recording, message screenshots and hook wording |
 | **EDDIE MANAGER — BASIC** | 1.1.0 | Vista Social uploads, channels, captions, scheduling, public replies, Opening DM and resource DM | Approved videos, matching scripts and connected Vista Social profiles |
 | **EDDIE Carousel** | 1.0.0 | Original educational carousels filled into your own Canva template | Editable Canva template, topic and optional inspiration |
@@ -41,7 +41,7 @@ The latest repository adds **EDDIE Landscape 1.0.0** and **EDDIE Sync Reaction 1
 
 **EDDIE MASTER EDITOR**
 
-> Use EDDIE MASTER EDITOR to edit this talking-head video. Keep me visible with stationary bold white captions outlined in black, just below my beard at the base of my neck. Use only my supplied pictures directly below the captions, appearing and disappearing instantly with no animation. If I provide and request a click, play it just before each picture. With no pictures, use captions only. Start with a 10-second placement preview.
+> Use EDDIE MASTER EDITOR to edit this talking-head video. Keep me visible with stationary bold white captions outlined in black, just below my beard at the base of my neck. Use my supplied pictures first; otherwise find high-quality Google images for the actual spoken topics. Use 9:16 portrait cards directly below the captions, with rounded corners and a soft shadow, appearing and disappearing instantly with no animation. Do not replace images with numbered topic labels. If I provide and request a click, play it just before each picture. If I explicitly request captions only, omit images. Start with a 10-second placement preview.
 
 **EDDIE INSIDER TEXT**
 
@@ -170,8 +170,8 @@ EDDIE MASTER EDITOR detects repeated short questions, yes/no answers and ranking
 
 ## Master Editor: four modes
 
-1. **Captions + text hook** — clean direct-to-camera cuts, stationary captions and a short opening hook.
-2. **Captions + Google images + text hook** — compare original-resolution Google Images results for the spoken topic. Put the strongest landscape image, ideally 16:9, below the captions with rounded corners and a soft shadow.
+1. **Captions + text hook** — available when captions-only is requested: clean direct-to-camera cuts, stationary captions and a short opening hook.
+2. **Captions + Google images + text hook** — default for new talking-head edits. Compare original-resolution Google Images results for the spoken topic. Put high-quality 9:16 portrait picture cards below the captions with rounded corners and a soft shadow. Never replace a topic picture with a numbered text label; supplied assets and explicit captions-only requests take priority.
 3. **Rapid Fire** — automatically selected for short Q&A or rankings, with topic pictures and large /10 scores.
 4. **Sync Reaction** — the source reel plays at normal speed with its own audio, centered in the lower two-thirds of the doctor’s frame. The doctor’s full-screen commentary starts after the reel and plays at **1.2×**, with pitch preserved and captions retimed. The charcoal-and-yellow top hook stays on screen from the first frame through the last.
 
@@ -211,3 +211,11 @@ Requires connected Vista Social tools or an authenticated browser for unsupporte
 ## EDDIE Quality Check
 
 Local speech alignment and export QC now produce timestamped findings, optional review clips, and a hash-bound release report. Checks cover cut boundaries, repeats, gaps, ASS captions, decode, black/frozen frames and audio peaks. Full playback, layout and natural audio review remain required; skipped checks cannot silently pass. See [.claude/skills/eddie-quality-check/SKILL.md](.claude/skills/eddie-quality-check/SKILL.md). Install its isolated Python requirements for WhisperX; the scanner itself uses Python plus FFmpeg/FFprobe.
+
+## Update EDDIE locally
+
+Ask your editing agent:
+
+> Update my local EDDIE installation from https://github.com/hrmd20/dwc-agent-eddie. Read the latest AGENTS.md and Master Editor skill. Preserve my raw footage, projects, exports, brand settings and local changes; review and resolve conflicts without overwriting them. Confirm the installed commit. For new talking-head edits and Rapid Fire, use high-quality original Google images in 9:16 portrait cards below captions, with rounded corners and a soft shadow; never substitute numbered topic labels. Respect supplied assets and explicit captions-only requests. Existing project presets are copied snapshots: identify them and offer to apply only these image settings when I choose a project. Do not re-edit, render, upload or publish any existing video yet.
+
+The repository update changes reusable defaults, not already-exported videos or copied project presets. A ZIP download must be replaced/refreshed as a package rather than assuming it has a Git remote.

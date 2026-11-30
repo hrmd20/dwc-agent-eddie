@@ -1,6 +1,6 @@
 {
   "name": "EDDIE Rapid Fire (Text hook, captions, images)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "canvas": {
     "width": 2160,
     "height": 3840,
@@ -45,12 +45,25 @@
   },
   "images": {
     "top": 2260,
-    "max_width": 1280,
-    "max_height": 940,
+    "max_width": 700,
+    "max_height": 1244,
     "fit": "contain",
     "transition": "hard pop",
     "timing": "question through answer",
-    "source": "Google Images unless supplied or explicitly selected alternatives"
+    "source": "Google Images unless supplied or explicitly selected alternatives",
+    "preferredPhotoAspectRatio": [
+      9,
+      16
+    ],
+    "corner_radius": 28,
+    "shadow": {
+      "opacity": 0.4,
+      "blur": 12,
+      "offset_y": 8
+    },
+    "text_card_substitution": false,
+    "quality": "Original-resolution Google source; not a search thumbnail",
+    "reference": ".agents/skills/eddie/references/image-selection.md"
   },
   "audio": {
     "source": "original recording",

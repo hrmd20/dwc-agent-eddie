@@ -19,9 +19,9 @@ The earlier 1080 × 1920 reference used approximately 67 px type and center y=11
 
 ## Optional still-image pop-ups
 
-Use the user's supplied or explicitly selected pictures first. When image search is enabled, follow [image selection and rounded cards](image-selection.md): relevant landscape photos near 16:9, rounded corners and subtle shadows. Captions-only requires no pictures. Match images to exact spoken concepts, preserving aspect ratios, legibility and face visibility. Do not generate or source extra assets without the user's request.
+Use the user's supplied or explicitly selected pictures first. When image search is enabled, follow [image selection and rounded cards](image-selection.md): high-quality Google topic photos in 9:16 portrait cards, rounded corners and subtle shadows. Do not substitute topic-name or numbered text cards for images. Captions-only requires no pictures. Match images to exact spoken concepts, preserving aspect ratios, legibility and face visibility. Do not generate or source extra assets without the user's request.
 
-Place each picture immediately below the caption area, about 12–24 px away at 1080-wide output (roughly the requested 3 mm visual gap). Reserve the tallest caption bounds so changing words do not move the picture. Starting maximum picture size is 860 × 540 within the canvas; fit proportionally rather than clipping.
+Place each picture immediately below the caption area, about 12–24 px away at 1080-wide output (roughly the requested 3 mm visual gap). Reserve the tallest caption bounds so changing words do not move the picture. For a 9:16 portrait card at 1080-wide output, start around 350 × 622 px and reduce both dimensions if the space below captions is smaller; include shadow and safe bottom clearance. Fit proportionally rather than clipping.
 
 At the concept cue, show the image instantly at final size and full opacity. Hold it still for that topic. Remove or replace it instantly at the topic change. No scale-in, bounce, pan, slide, fade or crossfade. No retained workflow-animation exception from earlier MASTER EDITOR versions.
 
