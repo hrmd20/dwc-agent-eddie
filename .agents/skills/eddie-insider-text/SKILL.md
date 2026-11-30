@@ -1,11 +1,13 @@
 ---
 name: eddie-insider-text
-description: Edit EDDIE INSIDER TEXT videos with a persistent charcoal/yellow hook, raised speech captions and supplied message screenshots. Use for this named style or doctor commentary on supplied messages; publishing belongs to EDDIE MANAGER.
+description: Edit EDDIE INSIDER TEXT videos with a persistent charcoal/yellow hook, raised speech captions and supplied message screenshots. Use only when the user explicitly requests EDDIE INSIDER TEXT or its specific treatment; supplied messages alone do not activate it. Publishing belongs to EDDIE MANAGER.
 ---
 
 # EDDIE INSIDER TEXT — 1.0.0
 
 A named Master Editor variant for commentary on supplied messages. Keep its defaults scoped to this style. Read the sibling `../eddie/SKILL.md` for speech cleanup and export review; the layout and duration overrides below take precedence. Use `presets/eddie-insider-text.json` from the repository root.
+
+**Activation: explicit user request only.** This is an optional extra, outside the four main content formats. A generic edit or automatic style recommendation must not select it. Honor a documented earlier explicit selection for the current project; do not re-request that selection on each revision.
 
 ## Approved treatment
 

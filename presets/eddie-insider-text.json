@@ -55,5 +55,11 @@
     "preserveCompleteFinalWord": true,
     "tail": "natural-pause-before-next-utterance"
   },
-  "reference": ".agents/skills/eddie-insider-text/SKILL.md"
+  "reference": ".agents/skills/eddie-insider-text/SKILL.md",
+  "activation": {
+    "mode": "explicit-user-request-only",
+    "optionalExtra": true,
+    "autoSelect": false,
+    "honorPriorExplicitProjectSelection": true
+  }
 }

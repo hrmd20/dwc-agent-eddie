@@ -2,6 +2,10 @@
 
 For first-time setup, “start EDDIE,” or help using this download, read `ONBOARDING.md` and guide the practice in plain language. `START HERE.html` is the user-facing welcome guide. Skip onboarding questions already answered by a concrete edit request.
 
+The four main content formats are **Talking Head, Rapid Fire, Sync Reaction, and Carousel**. Talking Head supports captions with Google topic images or an explicitly requested captions-only variant.
+
+**Landscape and EDDIE INSIDER TEXT are optional extras, never automatic defaults.** Activate either only when the user explicitly requests that named style or its specific treatment, including a documented earlier request for the current project. A horizontal source, supplied message screenshots, or a generic “choose the best style” request does not activate them. Do not carry their layout or duration overrides into other styles.
+
 Choose the requested workflow before editing:
 - EDDIE INSIDER TEXT: read `.agents/skills/eddie-insider-text/SKILL.md` (or matching Claude copy); persistent charcoal/yellow hook, raised captions below the lips and supplied message screenshots.
 - EDDIE MANAGER: read `.agents/skills/eddie-manager/SKILL.md` (or matching Claude copy); schedule approved videos in Vista Social with descriptions, first comments, and linked automations.

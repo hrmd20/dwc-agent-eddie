@@ -33,7 +33,9 @@ A script alone is enough to plan an edit. EDDIE needs your footage to make your 
 
 These four styles are part of **EDDIE MASTER EDITOR**. The charcoal title with white text and a yellow keyword stays on throughout Sync Reaction. The other modes default to a three-second title. Audio targets −14 LUFS. Direct-to-camera edits use subtle cut-ins and returns to the wider shot. New talking-head edits use high-quality original Google images in 9:16 portrait cards below the captions, with rounded corners and a soft shadow. No numbered text-card substitutes. Supplied assets and an explicit captions-only request take priority.
 
-Also available: **EDDIE Claude** for tightly cut vertical videos with centered framing and AI noise removal, **Landscape** for horizontal videos and **Carousel** for Canva slides using your own editable template.
+The four main formats are **Talking Head, Rapid Fire, Sync Reaction and Carousel**. Carousel uses your practice’s editable Canva template.
+
+**Optional extras—only when you ask:** Landscape for horizontal videos and EDDIE INSIDER TEXT for commentary on supplied messages. EDDIE will not choose these automatically from your files. EDDIE Claude is also available for tightly cut vertical videos with centered framing and AI noise removal.
 
 ### Using EDDIE Claude in Claude Code
 

@@ -9,6 +9,8 @@ MASTER EDITOR follows the simplified Preview 3 treatment: clean talking-head cut
 
 For first-use setup or the START HERE prompt, read [the welcome flow](../../../ONBOARDING.md). Keep normal editing requests direct; do not force onboarding.
 
+Landscape and EDDIE INSIDER TEXT are optional extras and require an explicit user request. Do not auto-select them from source orientation, supplied screenshots or a generic style recommendation. A documented prior explicit selection for the current project remains valid. The main content formats are Talking Head, Rapid Fire, Sync Reaction and Carousel; the modes below describe Master Editor video treatments.
+
 ## Four modes: select from the brief and script
 
 Honor an explicit mode or existing approved edit. Otherwise inspect the script/transcript:

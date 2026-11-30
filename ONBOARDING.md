@@ -6,7 +6,7 @@ Apply when the user asks to start/set up EDDIE, asks how to use the downloaded p
 
 Say briefly: “Welcome to EDDIE. I can help turn your recording into an edited video. Share your video and where you want the finished file saved; I can choose the style for you.” Adapt to information already supplied. Do not ask again for a known file, destination or approved style.
 
-Present the four Master Editor modes only if useful: captions + hook, captions + images + hook, Rapid Fire, and Sync Reaction. Sync Reaction centers the source reel in the lower two-thirds, keeps the title on top throughout, then switches to full-screen commentary at 1.2×. Landscape, Carousel and EDDIE Claude are additional workflows. For EDDIE Claude, read `.claude/skills/eddie-claude/SKILL.md` (or the Codex copy) and use its setup script if tools are missing. Load the corresponding skill before editing. Do not ask beginners to run project commands or edit JSON.
+Present the four Master Editor modes only if useful: captions + hook, captions + images + hook, Rapid Fire, and Sync Reaction. Sync Reaction centers the source reel in the lower two-thirds, keeps the title on top throughout, then switches to full-screen commentary at 1.2×. The four main content formats are Talking Head, Rapid Fire, Sync Reaction and Carousel. Landscape and EDDIE INSIDER TEXT are optional extras: use them only on an explicit user request, not because a file is horizontal or messages are supplied. EDDIE Claude is an additional workflow. For EDDIE Claude, read `.claude/skills/eddie-claude/SKILL.md` (or the Codex copy) and use its setup script if tools are missing. Load the corresponding skill before editing. Do not ask beginners to run project commands or edit JSON.
 
 ## Check readiness before promising a render
 

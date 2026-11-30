@@ -1,11 +1,13 @@
 ---
 name: eddie-landscape
-description: Edit talking-head videos in EDDIE Landscape style with 16:9 4K framing, stationary outlined white captions and natural, tightly cleaned speech cuts. Use when the user requests EDDIE Landscape or the approved V1 landscape style.
+description: Edit talking-head videos in EDDIE Landscape style with 16:9 4K framing, stationary outlined white captions and natural, tightly cleaned speech cuts. Use only when the user explicitly requests EDDIE Landscape or its specific landscape treatment; horizontal input alone does not activate it.
 ---
 
 # EDDIE Landscape
 
 Reproduce the approved V1 Revision 3 treatment: full landscape presenter footage, readable stationary captions, and clean conversational cuts. Current user instructions override defaults. Preserve the other EDDIE styles as separate choices.
+
+**Activation: explicit user request only.** This is an optional extra, outside the four main content formats. A generic edit or automatic style recommendation must not select it. Honor a documented earlier explicit selection for the current project; do not re-request that selection on each revision.
 
 ## Inputs and tools
 

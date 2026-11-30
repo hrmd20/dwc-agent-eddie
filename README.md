@@ -12,6 +12,12 @@
 
 EDDIE guides your first edit, recommends a style and checks the tools. The download contains instructions and presets; it is not a standalone editor and cannot launch itself. Your assistant may need one-time tool setup. See [requirements](#requirements).
 
+## Main formats and optional extras
+
+The four main content formats are **Talking Head, Rapid Fire, Sync Reaction, and Carousel**. Talking Head can use captions + Google images + hook, or captions only when requested.
+
+**Landscape and EDDIE INSIDER TEXT are optional extras, activated only when explicitly requested.** EDDIE must not auto-select them from horizontal footage, supplied screenshots, or “choose the best style.” A previously documented explicit selection remains valid for revisions of that project.
+
 ## Choose your style
 
 | Style | Style version | Visual treatment | You provide |

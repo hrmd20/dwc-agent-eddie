@@ -54,5 +54,11 @@
     "tightenPauses": true,
     "preserveCompleteWords": true,
     "preserveOriginals": true
+  },
+  "activation": {
+    "mode": "explicit-user-request-only",
+    "optionalExtra": true,
+    "autoSelect": false,
+    "honorPriorExplicitProjectSelection": true
   }
 }
